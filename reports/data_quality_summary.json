@@ -1,0 +1,80 @@
+{
+  "rows_before": 1067371,
+  "exact_duplicate_rows": 34335,
+  "missing_before": {
+    "InvoiceNo": 0,
+    "StockCode": 0,
+    "Description": 4382,
+    "Quantity": 0,
+    "InvoiceDate": 0,
+    "UnitPrice": 0,
+    "CustomerID": 243007,
+    "Country": 0,
+    "SourceSheet": 0
+  },
+  "rows_after_duplicate_removal": 1033036,
+  "rows_after_cleaning": 1033036,
+  "missing_invoice_dates_after_parse": 0,
+  "missing_descriptions": 4275,
+  "missing_customer_ids": 235151,
+  "missing_customer_ids_pct_of_rows": 22.763098285054927,
+  "zero_quantity_rows": 0,
+  "negative_quantity_rows_preserved": 22496,
+  "zero_or_negative_price_rows_preserved": 6019,
+  "cancelled_rows_preserved": 19104,
+  "cancelled_invoice_count": 8292,
+  "return_rows_preserved_excluding_cancellations": 3393,
+  "outlier_limits_positive_sales": {
+    "Quantity": {
+      "q1": 1.0,
+      "q3": 12.0,
+      "lower": -15.5,
+      "upper": 28.5,
+      "flagged_count": 53061
+    },
+    "UnitPrice": {
+      "q1": 1.25,
+      "q3": 4.13,
+      "lower": -3.0700000000000003,
+      "upper": 8.45,
+      "flagged_count": 78999
+    },
+    "Revenue": {
+      "q1": 4.13,
+      "q3": 17.700000000000003,
+      "lower": -16.225000000000005,
+      "upper": 38.05500000000001,
+      "flagged_count": 84954
+    }
+  },
+  "duplicate_rows_removed": 34335,
+  "raw_profile": {
+    "raw_rows_loaded": 1067371,
+    "raw_columns": [
+      "InvoiceNo",
+      "StockCode",
+      "Description",
+      "Quantity",
+      "InvoiceDate",
+      "UnitPrice",
+      "CustomerID",
+      "Country"
+    ],
+    "sheet_row_counts": {
+      "Year 2010-2011": 541910,
+      "Year 2009-2010": 525461
+    },
+    "raw_missing_values": {
+      "InvoiceNo": 0,
+      "StockCode": 0,
+      "Description": 4382,
+      "Quantity": 0,
+      "InvoiceDate": 0,
+      "UnitPrice": 0,
+      "CustomerID": 243007,
+      "Country": 0,
+      "SourceSheet": 0
+    },
+    "raw_duplicate_transaction_rows": 34335
+  }
+}
