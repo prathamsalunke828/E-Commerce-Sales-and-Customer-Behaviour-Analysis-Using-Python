@@ -117,9 +117,13 @@ Python 3.10+, Pandas, NumPy, Matplotlib, Seaborn, OpenPyXL, Jupyter Notebook/Jup
 
 ## Installation
 
+The original workbook and full cleaned CSV are stored with [Git Large File Storage (LFS)](https://docs.github.com/repositories/working-with-files/managing-large-files/about-git-large-file-storage). Install Git LFS before cloning, then fetch the data objects with `git lfs pull`; without LFS, these paths remain small pointer files. GitHub's current documentation lists a 2 GiB maximum per LFS file on GitHub Free/Pro and 10 GiB included storage and bandwidth; account quotas and billing terms can change.
+
 ```bash
+git lfs install
 git clone https://github.com/prathamsalunke828/E-Commerce-Sales-and-Customer-Behaviour-Analysis-Using-Python.git
 cd E-Commerce-Sales-and-Customer-Behaviour-Analysis-Using-Python
+git lfs pull
 python -m venv .venv
 # macOS/Linux
 source .venv/bin/activate
